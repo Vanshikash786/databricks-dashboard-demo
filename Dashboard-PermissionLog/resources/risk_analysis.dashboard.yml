@@ -1,0 +1,6 @@
+resources:
+  dashboards:
+    risk_analysis:
+      display_name: "Risk Analysis"
+      warehouse_id: 8f5c73db540bdbbf
+      file_path: ../src/risk_analysis.lvdash.json

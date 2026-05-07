@@ -1,0 +1,4508 @@
+{
+  "datasets": [
+    {
+      "displayName": "clsf_results_v4_country_region",
+      "name": "c5b1c54f",
+      "queryLines": [
+        "SELECT * FROM news.default.clsf_results_v4_country_region"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "displayName": "summary",
+      "layout": [
+        {
+          "position": {
+            "height": 2,
+            "width": 6,
+            "x": 0,
+            "y": 0
+          },
+          "widget": {
+            "multilineTextboxSpec": {
+              "lines": [
+                "# <span style=\"font-size:36px;line-height:1.5;text-decoration:underline\">Daily Risk Intelligence Overview (Global–Canada</span>)"
+              ]
+            },
+            "name": "0499196d"
+          }
+        },
+        {
+          "position": {
+            "height": 5,
+            "width": 1,
+            "x": 5,
+            "y": 6
+          },
+          "widget": {
+            "name": "4abb7ea0",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "c5b1c54f",
+                  "disaggregated": true,
+                  "fields": [
+                    {
+                      "expression": "`canada_risk_level_per_country`",
+                      "name": "canada_risk_level_per_country"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "encodings": {
+                "value": {
+                  "fieldName": "canada_risk_level_per_country",
+                  "style": {
+                    "fontSize": 36
+                  }
+                }
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Canada Risk Level per Country "
+              },
+              "version": 2,
+              "widgetType": "counter"
+            }
+          }
+        },
+        {
+          "position": {
+            "height": 4,
+            "width": 1,
+            "x": 5,
+            "y": 2
+          },
+          "widget": {
+            "name": "c666d8e5",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "c5b1c54f",
+                  "disaggregated": true,
+                  "fields": [
+                    {
+                      "expression": "`canada_risk_level_per_region`",
+                      "name": "canada_risk_level_per_region"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "encodings": {
+                "value": {
+                  "fieldName": "canada_risk_level_per_region",
+                  "style": {
+                    "fontSize": 36
+                  }
+                }
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Canada Risk Level Per Region"
+              },
+              "version": 2,
+              "widgetType": "counter"
+            }
+          }
+        },
+        {
+          "position": {
+            "height": 5,
+            "width": 1,
+            "x": 4,
+            "y": 6
+          },
+          "widget": {
+            "name": "efb38997",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "c5b1c54f",
+                  "disaggregated": true,
+                  "fields": [
+                    {
+                      "expression": "`global_risk_level_per_country`",
+                      "name": "global_risk_level_per_country"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "encodings": {
+                "value": {
+                  "fieldName": "global_risk_level_per_country",
+                  "style": {
+                    "fontSize": 36
+                  }
+                }
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Global Risk Level Per Country"
+              },
+              "version": 2,
+              "widgetType": "counter"
+            }
+          }
+        },
+        {
+          "position": {
+            "height": 4,
+            "width": 1,
+            "x": 4,
+            "y": 2
+          },
+          "widget": {
+            "name": "f6204b82",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "c5b1c54f",
+                  "disaggregated": true,
+                  "fields": [
+                    {
+                      "expression": "`global_risk_level_per_region`",
+                      "name": "global_risk_level_per_region"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "encodings": {
+                "value": {
+                  "fieldName": "global_risk_level_per_region",
+                  "style": {
+                    "fontSize": 36
+                  }
+                }
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Global risk Level Per Region "
+              },
+              "version": 2,
+              "widgetType": "counter"
+            }
+          }
+        },
+        {
+          "position": {
+            "height": 4,
+            "width": 6,
+            "x": 0,
+            "y": 11
+          },
+          "widget": {
+            "name": "6a9901ad",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "c5b1c54f",
+                  "disaggregated": true,
+                  "fields": [
+                    {
+                      "expression": "`summaries_aggregated_per_region_day`",
+                      "name": "summaries_aggregated_per_region_day"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "allowHTMLByDefault": false,
+              "condensed": true,
+              "encodings": {
+                "columns": [
+                  {
+                    "alignContent": "left",
+                    "allowHTML": false,
+                    "allowSearch": false,
+                    "booleanValues": [
+                      "false",
+                      "true"
+                    ],
+                    "displayAs": "string",
+                    "fieldName": "summaries_aggregated_per_region_day",
+                    "highlightLinks": false,
+                    "imageHeight": "",
+                    "imageTitleTemplate": "{{ @ }}",
+                    "imageUrlTemplate": "{{ @ }}",
+                    "imageWidth": "",
+                    "linkOpenInNewTab": true,
+                    "linkTextTemplate": "{{ @ }}",
+                    "linkTitleTemplate": "{{ @ }}",
+                    "linkUrlTemplate": "{{ @ }}",
+                    "order": 100012,
+                    "preserveWhitespace": false,
+                    "title": "summaries_aggregated_per_region_day",
+                    "type": "string",
+                    "useMonospaceFont": false,
+                    "visible": true
+                  }
+                ]
+              },
+              "frame": {
+                "showTitle": false
+              },
+              "invisibleColumns": [
+                {
+                  "alignContent": "right",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "dateTimeFormat": "DD/MM/YYYY",
+                  "displayAs": "datetime",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "date_to_group_per_day",
+                  "order": 100000,
+                  "preserveWhitespace": false,
+                  "title": "date_to_group_per_day",
+                  "type": "date",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "region",
+                  "order": 100001,
+                  "preserveWhitespace": false,
+                  "title": "region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "country",
+                  "order": 100002,
+                  "preserveWhitespace": false,
+                  "title": "country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "json",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "list_of_summaries_per_country_day",
+                  "order": 100003,
+                  "preserveWhitespace": false,
+                  "title": "list_of_summaries_per_country_day",
+                  "type": "complex",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "json",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "list_indicators_per_country_day",
+                  "order": 100004,
+                  "preserveWhitespace": false,
+                  "title": "list_indicators_per_country_day",
+                  "type": "complex",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "summaries_aggregated_per_country_day",
+                  "order": 100005,
+                  "preserveWhitespace": false,
+                  "title": "summaries_aggregated_per_country_day",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "global_risk_level_per_country",
+                  "order": 100006,
+                  "preserveWhitespace": false,
+                  "title": "global_risk_level_per_country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "rationale_for_global_risk_level_per_country",
+                  "order": 100007,
+                  "preserveWhitespace": false,
+                  "title": "rationale_for_global_risk_level_per_country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "canada_risk_level_per_country",
+                  "order": 100008,
+                  "preserveWhitespace": false,
+                  "title": "canada_risk_level_per_country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "rationale_for_canada_risk_level_per_country",
+                  "order": 100009,
+                  "preserveWhitespace": false,
+                  "title": "rationale_for_canada_risk_level_per_country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "json",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "list_of_summaries_per_region_day",
+                  "order": 100010,
+                  "preserveWhitespace": false,
+                  "title": "list_of_summaries_per_region_day",
+                  "type": "complex",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "json",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "list_indicators_per_region_day",
+                  "order": 100011,
+                  "preserveWhitespace": false,
+                  "title": "list_indicators_per_region_day",
+                  "type": "complex",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "global_risk_level_per_region",
+                  "order": 100013,
+                  "preserveWhitespace": false,
+                  "title": "global_risk_level_per_region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "rationale_for_global_risk_level_per_region",
+                  "order": 100014,
+                  "preserveWhitespace": false,
+                  "title": "rationale_for_global_risk_level_per_region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "canada_risk_level_per_region",
+                  "order": 100015,
+                  "preserveWhitespace": false,
+                  "title": "canada_risk_level_per_region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "rationale_for_canada_risk_level_per_region",
+                  "order": 100016,
+                  "preserveWhitespace": false,
+                  "title": "rationale_for_canada_risk_level_per_region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                }
+              ],
+              "itemsPerPage": 25,
+              "paginationSize": "default",
+              "version": 1,
+              "widgetType": "table",
+              "withRowNumber": false
+            }
+          }
+        },
+        {
+          "position": {
+            "height": 4,
+            "width": 6,
+            "x": 0,
+            "y": 15
+          },
+          "widget": {
+            "name": "97984ed2",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "c5b1c54f",
+                  "disaggregated": true,
+                  "fields": [
+                    {
+                      "expression": "`summaries_aggregated_per_country_day`",
+                      "name": "summaries_aggregated_per_country_day"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "allowHTMLByDefault": false,
+              "condensed": true,
+              "encodings": {
+                "columns": [
+                  {
+                    "alignContent": "left",
+                    "allowHTML": false,
+                    "allowSearch": false,
+                    "booleanValues": [
+                      "false",
+                      "true"
+                    ],
+                    "displayAs": "string",
+                    "fieldName": "summaries_aggregated_per_country_day",
+                    "highlightLinks": false,
+                    "imageHeight": "",
+                    "imageTitleTemplate": "{{ @ }}",
+                    "imageUrlTemplate": "{{ @ }}",
+                    "imageWidth": "",
+                    "linkOpenInNewTab": true,
+                    "linkTextTemplate": "{{ @ }}",
+                    "linkTitleTemplate": "{{ @ }}",
+                    "linkUrlTemplate": "{{ @ }}",
+                    "order": 100005,
+                    "preserveWhitespace": false,
+                    "title": "summaries_aggregated_per_country_day",
+                    "type": "string",
+                    "useMonospaceFont": false,
+                    "visible": true
+                  }
+                ]
+              },
+              "invisibleColumns": [
+                {
+                  "alignContent": "right",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "dateTimeFormat": "DD/MM/YYYY",
+                  "displayAs": "datetime",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "date_to_group_per_day",
+                  "order": 100000,
+                  "preserveWhitespace": false,
+                  "title": "date_to_group_per_day",
+                  "type": "date",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "region",
+                  "order": 100001,
+                  "preserveWhitespace": false,
+                  "title": "region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "country",
+                  "order": 100002,
+                  "preserveWhitespace": false,
+                  "title": "country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "json",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "list_of_summaries_per_country_day",
+                  "order": 100003,
+                  "preserveWhitespace": false,
+                  "title": "list_of_summaries_per_country_day",
+                  "type": "complex",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "json",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "list_indicators_per_country_day",
+                  "order": 100004,
+                  "preserveWhitespace": false,
+                  "title": "list_indicators_per_country_day",
+                  "type": "complex",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "global_risk_level_per_country",
+                  "order": 100006,
+                  "preserveWhitespace": false,
+                  "title": "global_risk_level_per_country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "rationale_for_global_risk_level_per_country",
+                  "order": 100007,
+                  "preserveWhitespace": false,
+                  "title": "rationale_for_global_risk_level_per_country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "canada_risk_level_per_country",
+                  "order": 100008,
+                  "preserveWhitespace": false,
+                  "title": "canada_risk_level_per_country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "rationale_for_canada_risk_level_per_country",
+                  "order": 100009,
+                  "preserveWhitespace": false,
+                  "title": "rationale_for_canada_risk_level_per_country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "json",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "list_of_summaries_per_region_day",
+                  "order": 100010,
+                  "preserveWhitespace": false,
+                  "title": "list_of_summaries_per_region_day",
+                  "type": "complex",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "json",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "list_indicators_per_region_day",
+                  "order": 100011,
+                  "preserveWhitespace": false,
+                  "title": "list_indicators_per_region_day",
+                  "type": "complex",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "summaries_aggregated_per_region_day",
+                  "order": 100012,
+                  "preserveWhitespace": false,
+                  "title": "summaries_aggregated_per_region_day",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "global_risk_level_per_region",
+                  "order": 100013,
+                  "preserveWhitespace": false,
+                  "title": "global_risk_level_per_region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "rationale_for_global_risk_level_per_region",
+                  "order": 100014,
+                  "preserveWhitespace": false,
+                  "title": "rationale_for_global_risk_level_per_region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "canada_risk_level_per_region",
+                  "order": 100015,
+                  "preserveWhitespace": false,
+                  "title": "canada_risk_level_per_region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "rationale_for_canada_risk_level_per_region",
+                  "order": 100016,
+                  "preserveWhitespace": false,
+                  "title": "rationale_for_canada_risk_level_per_region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                }
+              ],
+              "itemsPerPage": 25,
+              "paginationSize": "default",
+              "version": 1,
+              "widgetType": "table",
+              "withRowNumber": false
+            }
+          }
+        },
+        {
+          "position": {
+            "height": 9,
+            "width": 4,
+            "x": 0,
+            "y": 2
+          },
+          "widget": {
+            "name": "3e308243",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "c5b1c54f",
+                  "disaggregated": false,
+                  "fields": [
+                    {
+                      "expression": "`global_risk_level_per_country`",
+                      "name": "global_risk_level_per_country"
+                    },
+                    {
+                      "expression": "`country`",
+                      "name": "country"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "encodings": {
+                "color": {
+                  "fieldName": "global_risk_level_per_country",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                },
+                "region": {
+                  "admin0": {
+                    "fieldName": "country",
+                    "geographicRole": "admin0-name",
+                    "type": "field"
+                  },
+                  "regionType": "mapbox-v4-admin"
+                }
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Global Risk Level Per Country\n"
+              },
+              "version": 1,
+              "widgetType": "choropleth-map"
+            }
+          }
+        }
+      ],
+      "name": "4e6e0bfa",
+      "pageType": "PAGE_TYPE_CANVAS"
+    },
+    {
+      "displayName": "Global Filters",
+      "layout": [
+        {
+          "position": {
+            "height": 2,
+            "width": 1,
+            "x": 0,
+            "y": 0
+          },
+          "widget": {
+            "name": "3c7107bf",
+            "queries": [
+              {
+                "name": "dashboards/01f0b020c101141b85f979fd420f91a1/datasets/01f0b020f84416c980c8f9f8bccd9a5e_date_to_group_per_day",
+                "query": {
+                  "datasetName": "c5b1c54f",
+                  "disaggregated": false,
+                  "fields": [
+                    {
+                      "expression": "`date_to_group_per_day`",
+                      "name": "date_to_group_per_day"
+                    },
+                    {
+                      "expression": "COUNT_IF(`associative_filter_predicate_group`)",
+                      "name": "date_to_group_per_day_associativity"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "encodings": {
+                "fields": [
+                  {
+                    "fieldName": "date_to_group_per_day",
+                    "queryName": "dashboards/01f0b020c101141b85f979fd420f91a1/datasets/01f0b020f84416c980c8f9f8bccd9a5e_date_to_group_per_day"
+                  }
+                ]
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Date"
+              },
+              "version": 2,
+              "widgetType": "filter-single-select"
+            }
+          }
+        },
+        {
+          "position": {
+            "height": 2,
+            "width": 1,
+            "x": 0,
+            "y": 4
+          },
+          "widget": {
+            "name": "a06e8bbe",
+            "queries": [
+              {
+                "name": "dashboards/01f0b020c101141b85f979fd420f91a1/datasets/01f0b020f84416c980c8f9f8bccd9a5e_country",
+                "query": {
+                  "datasetName": "c5b1c54f",
+                  "disaggregated": false,
+                  "fields": [
+                    {
+                      "expression": "`country`",
+                      "name": "country"
+                    },
+                    {
+                      "expression": "COUNT_IF(`associative_filter_predicate_group`)",
+                      "name": "country_associativity"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "encodings": {
+                "fields": [
+                  {
+                    "fieldName": "country",
+                    "queryName": "dashboards/01f0b020c101141b85f979fd420f91a1/datasets/01f0b020f84416c980c8f9f8bccd9a5e_country"
+                  }
+                ]
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Country"
+              },
+              "version": 2,
+              "widgetType": "filter-single-select"
+            }
+          }
+        },
+        {
+          "position": {
+            "height": 2,
+            "width": 1,
+            "x": 0,
+            "y": 2
+          },
+          "widget": {
+            "name": "d71cd0db",
+            "queries": [
+              {
+                "name": "dashboards/01f0b020c101141b85f979fd420f91a1/datasets/01f0b020f84416c980c8f9f8bccd9a5e_region",
+                "query": {
+                  "datasetName": "c5b1c54f",
+                  "disaggregated": false,
+                  "fields": [
+                    {
+                      "expression": "`region`",
+                      "name": "region"
+                    },
+                    {
+                      "expression": "COUNT_IF(`associative_filter_predicate_group`)",
+                      "name": "region_associativity"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "encodings": {
+                "fields": [
+                  {
+                    "fieldName": "region",
+                    "queryName": "dashboards/01f0b020c101141b85f979fd420f91a1/datasets/01f0b020f84416c980c8f9f8bccd9a5e_region"
+                  }
+                ]
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Region"
+              },
+              "version": 2,
+              "widgetType": "filter-single-select"
+            }
+          }
+        }
+      ],
+      "name": "f0c1beb0",
+      "pageType": "PAGE_TYPE_GLOBAL_FILTERS"
+    },
+    {
+      "displayName": "summary 1",
+      "layout": [
+        {
+          "position": {
+            "height": 2,
+            "width": 6,
+            "x": 0,
+            "y": 0
+          },
+          "widget": {
+            "multilineTextboxSpec": {
+              "lines": [
+                "# <span style=\"font-size:36px;line-height:1.5;text-decoration:underline\">Daily Risk Intelligence Overview (Global–Canada</span>)"
+              ]
+            },
+            "name": "9f38287d"
+          }
+        },
+        {
+          "position": {
+            "height": 4,
+            "width": 6,
+            "x": 0,
+            "y": 9
+          },
+          "widget": {
+            "name": "d39996da",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "c5b1c54f",
+                  "disaggregated": true,
+                  "fields": [
+                    {
+                      "expression": "`summaries_aggregated_per_region_day`",
+                      "name": "summaries_aggregated_per_region_day"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "allowHTMLByDefault": false,
+              "condensed": true,
+              "encodings": {
+                "columns": [
+                  {
+                    "alignContent": "left",
+                    "allowHTML": false,
+                    "allowSearch": false,
+                    "booleanValues": [
+                      "false",
+                      "true"
+                    ],
+                    "displayAs": "string",
+                    "fieldName": "summaries_aggregated_per_region_day",
+                    "highlightLinks": false,
+                    "imageHeight": "",
+                    "imageTitleTemplate": "{{ @ }}",
+                    "imageUrlTemplate": "{{ @ }}",
+                    "imageWidth": "",
+                    "linkOpenInNewTab": true,
+                    "linkTextTemplate": "{{ @ }}",
+                    "linkTitleTemplate": "{{ @ }}",
+                    "linkUrlTemplate": "{{ @ }}",
+                    "order": 100012,
+                    "preserveWhitespace": false,
+                    "title": "summaries_aggregated_per_region_day",
+                    "type": "string",
+                    "useMonospaceFont": false,
+                    "visible": true
+                  }
+                ]
+              },
+              "frame": {
+                "showTitle": false
+              },
+              "invisibleColumns": [
+                {
+                  "alignContent": "right",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "dateTimeFormat": "DD/MM/YYYY",
+                  "displayAs": "datetime",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "date_to_group_per_day",
+                  "order": 100000,
+                  "preserveWhitespace": false,
+                  "title": "date_to_group_per_day",
+                  "type": "date",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "region",
+                  "order": 100001,
+                  "preserveWhitespace": false,
+                  "title": "region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "country",
+                  "order": 100002,
+                  "preserveWhitespace": false,
+                  "title": "country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "json",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "list_of_summaries_per_country_day",
+                  "order": 100003,
+                  "preserveWhitespace": false,
+                  "title": "list_of_summaries_per_country_day",
+                  "type": "complex",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "json",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "list_indicators_per_country_day",
+                  "order": 100004,
+                  "preserveWhitespace": false,
+                  "title": "list_indicators_per_country_day",
+                  "type": "complex",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "summaries_aggregated_per_country_day",
+                  "order": 100005,
+                  "preserveWhitespace": false,
+                  "title": "summaries_aggregated_per_country_day",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "global_risk_level_per_country",
+                  "order": 100006,
+                  "preserveWhitespace": false,
+                  "title": "global_risk_level_per_country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "rationale_for_global_risk_level_per_country",
+                  "order": 100007,
+                  "preserveWhitespace": false,
+                  "title": "rationale_for_global_risk_level_per_country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "canada_risk_level_per_country",
+                  "order": 100008,
+                  "preserveWhitespace": false,
+                  "title": "canada_risk_level_per_country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "rationale_for_canada_risk_level_per_country",
+                  "order": 100009,
+                  "preserveWhitespace": false,
+                  "title": "rationale_for_canada_risk_level_per_country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "json",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "list_of_summaries_per_region_day",
+                  "order": 100010,
+                  "preserveWhitespace": false,
+                  "title": "list_of_summaries_per_region_day",
+                  "type": "complex",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "json",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "list_indicators_per_region_day",
+                  "order": 100011,
+                  "preserveWhitespace": false,
+                  "title": "list_indicators_per_region_day",
+                  "type": "complex",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "global_risk_level_per_region",
+                  "order": 100013,
+                  "preserveWhitespace": false,
+                  "title": "global_risk_level_per_region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "rationale_for_global_risk_level_per_region",
+                  "order": 100014,
+                  "preserveWhitespace": false,
+                  "title": "rationale_for_global_risk_level_per_region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "canada_risk_level_per_region",
+                  "order": 100015,
+                  "preserveWhitespace": false,
+                  "title": "canada_risk_level_per_region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "rationale_for_canada_risk_level_per_region",
+                  "order": 100016,
+                  "preserveWhitespace": false,
+                  "title": "rationale_for_canada_risk_level_per_region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                }
+              ],
+              "itemsPerPage": 25,
+              "paginationSize": "default",
+              "version": 1,
+              "widgetType": "table",
+              "withRowNumber": false
+            }
+          }
+        },
+        {
+          "position": {
+            "height": 4,
+            "width": 6,
+            "x": 0,
+            "y": 13
+          },
+          "widget": {
+            "name": "82a57f61",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "c5b1c54f",
+                  "disaggregated": true,
+                  "fields": [
+                    {
+                      "expression": "`summaries_aggregated_per_country_day`",
+                      "name": "summaries_aggregated_per_country_day"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "allowHTMLByDefault": false,
+              "condensed": true,
+              "encodings": {
+                "columns": [
+                  {
+                    "alignContent": "left",
+                    "allowHTML": false,
+                    "allowSearch": false,
+                    "booleanValues": [
+                      "false",
+                      "true"
+                    ],
+                    "displayAs": "string",
+                    "fieldName": "summaries_aggregated_per_country_day",
+                    "highlightLinks": false,
+                    "imageHeight": "",
+                    "imageTitleTemplate": "{{ @ }}",
+                    "imageUrlTemplate": "{{ @ }}",
+                    "imageWidth": "",
+                    "linkOpenInNewTab": true,
+                    "linkTextTemplate": "{{ @ }}",
+                    "linkTitleTemplate": "{{ @ }}",
+                    "linkUrlTemplate": "{{ @ }}",
+                    "order": 100005,
+                    "preserveWhitespace": false,
+                    "title": "summaries_aggregated_per_country_day",
+                    "type": "string",
+                    "useMonospaceFont": false,
+                    "visible": true
+                  }
+                ]
+              },
+              "invisibleColumns": [
+                {
+                  "alignContent": "right",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "dateTimeFormat": "DD/MM/YYYY",
+                  "displayAs": "datetime",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "date_to_group_per_day",
+                  "order": 100000,
+                  "preserveWhitespace": false,
+                  "title": "date_to_group_per_day",
+                  "type": "date",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "region",
+                  "order": 100001,
+                  "preserveWhitespace": false,
+                  "title": "region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "country",
+                  "order": 100002,
+                  "preserveWhitespace": false,
+                  "title": "country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "json",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "list_of_summaries_per_country_day",
+                  "order": 100003,
+                  "preserveWhitespace": false,
+                  "title": "list_of_summaries_per_country_day",
+                  "type": "complex",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "json",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "list_indicators_per_country_day",
+                  "order": 100004,
+                  "preserveWhitespace": false,
+                  "title": "list_indicators_per_country_day",
+                  "type": "complex",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "global_risk_level_per_country",
+                  "order": 100006,
+                  "preserveWhitespace": false,
+                  "title": "global_risk_level_per_country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "rationale_for_global_risk_level_per_country",
+                  "order": 100007,
+                  "preserveWhitespace": false,
+                  "title": "rationale_for_global_risk_level_per_country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "canada_risk_level_per_country",
+                  "order": 100008,
+                  "preserveWhitespace": false,
+                  "title": "canada_risk_level_per_country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "rationale_for_canada_risk_level_per_country",
+                  "order": 100009,
+                  "preserveWhitespace": false,
+                  "title": "rationale_for_canada_risk_level_per_country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "json",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "list_of_summaries_per_region_day",
+                  "order": 100010,
+                  "preserveWhitespace": false,
+                  "title": "list_of_summaries_per_region_day",
+                  "type": "complex",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "json",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "list_indicators_per_region_day",
+                  "order": 100011,
+                  "preserveWhitespace": false,
+                  "title": "list_indicators_per_region_day",
+                  "type": "complex",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "summaries_aggregated_per_region_day",
+                  "order": 100012,
+                  "preserveWhitespace": false,
+                  "title": "summaries_aggregated_per_region_day",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "global_risk_level_per_region",
+                  "order": 100013,
+                  "preserveWhitespace": false,
+                  "title": "global_risk_level_per_region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "rationale_for_global_risk_level_per_region",
+                  "order": 100014,
+                  "preserveWhitespace": false,
+                  "title": "rationale_for_global_risk_level_per_region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "canada_risk_level_per_region",
+                  "order": 100015,
+                  "preserveWhitespace": false,
+                  "title": "canada_risk_level_per_region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "rationale_for_canada_risk_level_per_region",
+                  "order": 100016,
+                  "preserveWhitespace": false,
+                  "title": "rationale_for_canada_risk_level_per_region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                }
+              ],
+              "itemsPerPage": 25,
+              "paginationSize": "default",
+              "version": 1,
+              "widgetType": "table",
+              "withRowNumber": false
+            }
+          }
+        },
+        {
+          "position": {
+            "height": 7,
+            "width": 3,
+            "x": 0,
+            "y": 2
+          },
+          "widget": {
+            "name": "3229c6ce",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "c5b1c54f",
+                  "disaggregated": false,
+                  "fields": [
+                    {
+                      "expression": "`global_risk_level_per_country`",
+                      "name": "global_risk_level_per_country"
+                    },
+                    {
+                      "expression": "`country`",
+                      "name": "country"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "encodings": {
+                "color": {
+                  "fieldName": "global_risk_level_per_country",
+                  "scale": {
+                    "mappings": [
+                      {
+                        "color": "#E8B200",
+                        "value": "Low"
+                      },
+                      {
+                        "color": "#7D912A",
+                        "value": "Medium"
+                      }
+                    ],
+                    "type": "categorical"
+                  }
+                },
+                "y": {
+                  "fieldName": "country",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                }
+              },
+              "version": 3,
+              "widgetType": "heatmap"
+            }
+          }
+        },
+        {
+          "position": {
+            "height": 7,
+            "width": 3,
+            "x": 3,
+            "y": 2
+          },
+          "widget": {
+            "name": "1eaf32b3",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "c5b1c54f",
+                  "disaggregated": false,
+                  "fields": [
+                    {
+                      "expression": "`canada_risk_level_per_country`",
+                      "name": "canada_risk_level_per_country"
+                    },
+                    {
+                      "expression": "`country`",
+                      "name": "country"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "encodings": {
+                "color": {
+                  "fieldName": "canada_risk_level_per_country",
+                  "scale": {
+                    "mappings": [
+                      {
+                        "color": "#E8B200",
+                        "value": "Low"
+                      },
+                      {
+                        "color": "#7D912A",
+                        "value": "Medium"
+                      }
+                    ],
+                    "type": "categorical"
+                  }
+                },
+                "y": {
+                  "fieldName": "country",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                }
+              },
+              "version": 3,
+              "widgetType": "heatmap"
+            }
+          }
+        }
+      ],
+      "name": "702228af",
+      "pageType": "PAGE_TYPE_CANVAS"
+    },
+    {
+      "displayName": "Reason",
+      "layout": [
+        {
+          "position": {
+            "height": 3,
+            "width": 5,
+            "x": 1,
+            "y": 3
+          },
+          "widget": {
+            "name": "f79272bd",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "c5b1c54f",
+                  "disaggregated": true,
+                  "fields": [
+                    {
+                      "expression": "`rationale_for_global_risk_level_per_country`",
+                      "name": "rationale_for_global_risk_level_per_country"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "allowHTMLByDefault": false,
+              "condensed": true,
+              "encodings": {
+                "columns": [
+                  {
+                    "alignContent": "left",
+                    "allowHTML": false,
+                    "allowSearch": false,
+                    "booleanValues": [
+                      "false",
+                      "true"
+                    ],
+                    "displayAs": "string",
+                    "fieldName": "rationale_for_global_risk_level_per_country",
+                    "highlightLinks": false,
+                    "imageHeight": "",
+                    "imageTitleTemplate": "{{ @ }}",
+                    "imageUrlTemplate": "{{ @ }}",
+                    "imageWidth": "",
+                    "linkOpenInNewTab": true,
+                    "linkTextTemplate": "{{ @ }}",
+                    "linkTitleTemplate": "{{ @ }}",
+                    "linkUrlTemplate": "{{ @ }}",
+                    "order": 100007,
+                    "preserveWhitespace": false,
+                    "title": "Reason for Global Risk Level Per Country",
+                    "type": "string",
+                    "useMonospaceFont": false,
+                    "visible": true
+                  }
+                ]
+              },
+              "frame": {
+                "showTitle": false
+              },
+              "invisibleColumns": [
+                {
+                  "alignContent": "right",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "dateTimeFormat": "DD/MM/YYYY",
+                  "displayAs": "datetime",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "date_to_group_per_day",
+                  "order": 100000,
+                  "preserveWhitespace": false,
+                  "title": "date_to_group_per_day",
+                  "type": "date",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "region",
+                  "order": 100001,
+                  "preserveWhitespace": false,
+                  "title": "region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "country",
+                  "order": 100002,
+                  "preserveWhitespace": false,
+                  "title": "country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "json",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "list_of_summaries_per_country_day",
+                  "order": 100003,
+                  "preserveWhitespace": false,
+                  "title": "list_of_summaries_per_country_day",
+                  "type": "complex",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "json",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "list_indicators_per_country_day",
+                  "order": 100004,
+                  "preserveWhitespace": false,
+                  "title": "list_indicators_per_country_day",
+                  "type": "complex",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "summaries_aggregated_per_country_day",
+                  "order": 100005,
+                  "preserveWhitespace": false,
+                  "title": "summaries_aggregated_per_country_day",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "global_risk_level_per_country",
+                  "order": 100006,
+                  "preserveWhitespace": false,
+                  "title": "global_risk_level_per_country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "canada_risk_level_per_country",
+                  "order": 100008,
+                  "preserveWhitespace": false,
+                  "title": "canada_risk_level_per_country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "center",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "rationale_for_canada_risk_level_per_country",
+                  "order": 100009,
+                  "preserveWhitespace": false,
+                  "title": "Reason for global risk level per country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "json",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "list_of_summaries_per_region_day",
+                  "order": 100010,
+                  "preserveWhitespace": false,
+                  "title": "list_of_summaries_per_region_day",
+                  "type": "complex",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "json",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "list_indicators_per_region_day",
+                  "order": 100011,
+                  "preserveWhitespace": false,
+                  "title": "list_indicators_per_region_day",
+                  "type": "complex",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "summaries_aggregated_per_region_day",
+                  "order": 100012,
+                  "preserveWhitespace": false,
+                  "title": "summaries_aggregated_per_region_day",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "global_risk_level_per_region",
+                  "order": 100013,
+                  "preserveWhitespace": false,
+                  "title": "global_risk_level_per_region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "rationale_for_global_risk_level_per_region",
+                  "order": 100014,
+                  "preserveWhitespace": false,
+                  "title": "Reason for_global_risk_level_per_region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "canada_risk_level_per_region",
+                  "order": 100015,
+                  "preserveWhitespace": false,
+                  "title": "canada_risk_level_per_region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "rationale_for_canada_risk_level_per_region",
+                  "order": 100016,
+                  "preserveWhitespace": false,
+                  "title": "rationale_for_canada_risk_level_per_region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                }
+              ],
+              "itemsPerPage": 25,
+              "paginationSize": "default",
+              "version": 1,
+              "widgetType": "table",
+              "withRowNumber": false
+            }
+          }
+        },
+        {
+          "position": {
+            "height": 3,
+            "width": 5,
+            "x": 1,
+            "y": 6
+          },
+          "widget": {
+            "name": "2e85110d",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "c5b1c54f",
+                  "disaggregated": true,
+                  "fields": [
+                    {
+                      "expression": "`rationale_for_canada_risk_level_per_country`",
+                      "name": "rationale_for_canada_risk_level_per_country"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "allowHTMLByDefault": false,
+              "condensed": true,
+              "encodings": {
+                "columns": [
+                  {
+                    "alignContent": "left",
+                    "allowHTML": false,
+                    "allowSearch": false,
+                    "booleanValues": [
+                      "false",
+                      "true"
+                    ],
+                    "displayAs": "string",
+                    "fieldName": "rationale_for_canada_risk_level_per_country",
+                    "highlightLinks": false,
+                    "imageHeight": "",
+                    "imageTitleTemplate": "{{ @ }}",
+                    "imageUrlTemplate": "{{ @ }}",
+                    "imageWidth": "",
+                    "linkOpenInNewTab": true,
+                    "linkTextTemplate": "{{ @ }}",
+                    "linkTitleTemplate": "{{ @ }}",
+                    "linkUrlTemplate": "{{ @ }}",
+                    "order": 100009,
+                    "preserveWhitespace": false,
+                    "title": "Reason_for_canada_risk_level_per_country",
+                    "type": "string",
+                    "useMonospaceFont": false,
+                    "visible": true
+                  }
+                ]
+              },
+              "invisibleColumns": [
+                {
+                  "alignContent": "right",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "dateTimeFormat": "DD/MM/YYYY",
+                  "displayAs": "datetime",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "date_to_group_per_day",
+                  "order": 100000,
+                  "preserveWhitespace": false,
+                  "title": "date_to_group_per_day",
+                  "type": "date",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "region",
+                  "order": 100001,
+                  "preserveWhitespace": false,
+                  "title": "region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "country",
+                  "order": 100002,
+                  "preserveWhitespace": false,
+                  "title": "country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "json",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "list_of_summaries_per_country_day",
+                  "order": 100003,
+                  "preserveWhitespace": false,
+                  "title": "list_of_summaries_per_country_day",
+                  "type": "complex",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "json",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "list_indicators_per_country_day",
+                  "order": 100004,
+                  "preserveWhitespace": false,
+                  "title": "list_indicators_per_country_day",
+                  "type": "complex",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "summaries_aggregated_per_country_day",
+                  "order": 100005,
+                  "preserveWhitespace": false,
+                  "title": "summaries_aggregated_per_country_day",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "global_risk_level_per_country",
+                  "order": 100006,
+                  "preserveWhitespace": false,
+                  "title": "global_risk_level_per_country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "rationale_for_global_risk_level_per_country",
+                  "order": 100007,
+                  "preserveWhitespace": false,
+                  "title": "rationale_for_global_risk_level_per_country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "canada_risk_level_per_country",
+                  "order": 100008,
+                  "preserveWhitespace": false,
+                  "title": "canada_risk_level_per_country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "json",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "list_of_summaries_per_region_day",
+                  "order": 100010,
+                  "preserveWhitespace": false,
+                  "title": "list_of_summaries_per_region_day",
+                  "type": "complex",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "json",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "list_indicators_per_region_day",
+                  "order": 100011,
+                  "preserveWhitespace": false,
+                  "title": "list_indicators_per_region_day",
+                  "type": "complex",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "summaries_aggregated_per_region_day",
+                  "order": 100012,
+                  "preserveWhitespace": false,
+                  "title": "summaries_aggregated_per_region_day",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "global_risk_level_per_region",
+                  "order": 100013,
+                  "preserveWhitespace": false,
+                  "title": "global_risk_level_per_region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "rationale_for_global_risk_level_per_region",
+                  "order": 100014,
+                  "preserveWhitespace": false,
+                  "title": "rationale_for_global_risk_level_per_region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "canada_risk_level_per_region",
+                  "order": 100015,
+                  "preserveWhitespace": false,
+                  "title": "canada_risk_level_per_region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "rationale_for_canada_risk_level_per_region",
+                  "order": 100016,
+                  "preserveWhitespace": false,
+                  "title": "rationale_for_canada_risk_level_per_region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                }
+              ],
+              "itemsPerPage": 25,
+              "paginationSize": "default",
+              "version": 1,
+              "widgetType": "table",
+              "withRowNumber": false
+            }
+          }
+        },
+        {
+          "position": {
+            "height": 3,
+            "width": 5,
+            "x": 1,
+            "y": 0
+          },
+          "widget": {
+            "name": "788f00dc",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "c5b1c54f",
+                  "disaggregated": true,
+                  "fields": [
+                    {
+                      "expression": "`rationale_for_global_risk_level_per_region`",
+                      "name": "rationale_for_global_risk_level_per_region"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "allowHTMLByDefault": false,
+              "condensed": true,
+              "encodings": {
+                "columns": [
+                  {
+                    "alignContent": "left",
+                    "allowHTML": false,
+                    "allowSearch": false,
+                    "booleanValues": [
+                      "false",
+                      "true"
+                    ],
+                    "displayAs": "string",
+                    "fieldName": "rationale_for_global_risk_level_per_region",
+                    "highlightLinks": false,
+                    "imageHeight": "",
+                    "imageTitleTemplate": "{{ @ }}",
+                    "imageUrlTemplate": "{{ @ }}",
+                    "imageWidth": "",
+                    "linkOpenInNewTab": true,
+                    "linkTextTemplate": "{{ @ }}",
+                    "linkTitleTemplate": "{{ @ }}",
+                    "linkUrlTemplate": "{{ @ }}",
+                    "order": 100014,
+                    "preserveWhitespace": false,
+                    "title": "Reason for Global Risk Level Per Region",
+                    "type": "string",
+                    "useMonospaceFont": false,
+                    "visible": true
+                  }
+                ]
+              },
+              "invisibleColumns": [
+                {
+                  "alignContent": "right",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "dateTimeFormat": "DD/MM/YYYY",
+                  "displayAs": "datetime",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "date_to_group_per_day",
+                  "order": 100000,
+                  "preserveWhitespace": false,
+                  "title": "date_to_group_per_day",
+                  "type": "date",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "region",
+                  "order": 100001,
+                  "preserveWhitespace": false,
+                  "title": "region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "country",
+                  "order": 100002,
+                  "preserveWhitespace": false,
+                  "title": "country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "json",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "list_of_summaries_per_country_day",
+                  "order": 100003,
+                  "preserveWhitespace": false,
+                  "title": "list_of_summaries_per_country_day",
+                  "type": "complex",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "json",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "list_indicators_per_country_day",
+                  "order": 100004,
+                  "preserveWhitespace": false,
+                  "title": "list_indicators_per_country_day",
+                  "type": "complex",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "summaries_aggregated_per_country_day",
+                  "order": 100005,
+                  "preserveWhitespace": false,
+                  "title": "summaries_aggregated_per_country_day",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "global_risk_level_per_country",
+                  "order": 100006,
+                  "preserveWhitespace": false,
+                  "title": "global_risk_level_per_country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "rationale_for_global_risk_level_per_country",
+                  "order": 100007,
+                  "preserveWhitespace": false,
+                  "title": "rationale_for_global_risk_level_per_country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "canada_risk_level_per_country",
+                  "order": 100008,
+                  "preserveWhitespace": false,
+                  "title": "canada_risk_level_per_country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "rationale_for_canada_risk_level_per_country",
+                  "order": 100009,
+                  "preserveWhitespace": false,
+                  "title": "rationale_for_canada_risk_level_per_country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "json",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "list_of_summaries_per_region_day",
+                  "order": 100010,
+                  "preserveWhitespace": false,
+                  "title": "list_of_summaries_per_region_day",
+                  "type": "complex",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "json",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "list_indicators_per_region_day",
+                  "order": 100011,
+                  "preserveWhitespace": false,
+                  "title": "list_indicators_per_region_day",
+                  "type": "complex",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "summaries_aggregated_per_region_day",
+                  "order": 100012,
+                  "preserveWhitespace": false,
+                  "title": "summaries_aggregated_per_region_day",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "global_risk_level_per_region",
+                  "order": 100013,
+                  "preserveWhitespace": false,
+                  "title": "global_risk_level_per_region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "canada_risk_level_per_region",
+                  "order": 100015,
+                  "preserveWhitespace": false,
+                  "title": "canada_risk_level_per_region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "rationale_for_canada_risk_level_per_region",
+                  "order": 100016,
+                  "preserveWhitespace": false,
+                  "title": "rationale_for_canada_risk_level_per_region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                }
+              ],
+              "itemsPerPage": 25,
+              "paginationSize": "default",
+              "version": 1,
+              "widgetType": "table",
+              "withRowNumber": false
+            }
+          }
+        },
+        {
+          "position": {
+            "height": 3,
+            "width": 5,
+            "x": 1,
+            "y": 9
+          },
+          "widget": {
+            "name": "e9783fdd",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "c5b1c54f",
+                  "disaggregated": true,
+                  "fields": [
+                    {
+                      "expression": "`rationale_for_canada_risk_level_per_region`",
+                      "name": "rationale_for_canada_risk_level_per_region"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "allowHTMLByDefault": false,
+              "condensed": true,
+              "encodings": {
+                "columns": [
+                  {
+                    "alignContent": "left",
+                    "allowHTML": false,
+                    "allowSearch": false,
+                    "booleanValues": [
+                      "false",
+                      "true"
+                    ],
+                    "displayAs": "string",
+                    "fieldName": "rationale_for_canada_risk_level_per_region",
+                    "highlightLinks": false,
+                    "imageHeight": "",
+                    "imageTitleTemplate": "{{ @ }}",
+                    "imageUrlTemplate": "{{ @ }}",
+                    "imageWidth": "",
+                    "linkOpenInNewTab": true,
+                    "linkTextTemplate": "{{ @ }}",
+                    "linkTitleTemplate": "{{ @ }}",
+                    "linkUrlTemplate": "{{ @ }}",
+                    "order": 100016,
+                    "preserveWhitespace": false,
+                    "title": "Reason_for_canada_risk_level_per_region",
+                    "type": "string",
+                    "useMonospaceFont": false,
+                    "visible": true
+                  }
+                ]
+              },
+              "invisibleColumns": [
+                {
+                  "alignContent": "right",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "dateTimeFormat": "DD/MM/YYYY",
+                  "displayAs": "datetime",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "date_to_group_per_day",
+                  "order": 100000,
+                  "preserveWhitespace": false,
+                  "title": "date_to_group_per_day",
+                  "type": "date",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "region",
+                  "order": 100001,
+                  "preserveWhitespace": false,
+                  "title": "region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "country",
+                  "order": 100002,
+                  "preserveWhitespace": false,
+                  "title": "country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "json",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "list_of_summaries_per_country_day",
+                  "order": 100003,
+                  "preserveWhitespace": false,
+                  "title": "list_of_summaries_per_country_day",
+                  "type": "complex",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "json",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "list_indicators_per_country_day",
+                  "order": 100004,
+                  "preserveWhitespace": false,
+                  "title": "list_indicators_per_country_day",
+                  "type": "complex",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "summaries_aggregated_per_country_day",
+                  "order": 100005,
+                  "preserveWhitespace": false,
+                  "title": "summaries_aggregated_per_country_day",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "global_risk_level_per_country",
+                  "order": 100006,
+                  "preserveWhitespace": false,
+                  "title": "global_risk_level_per_country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "rationale_for_global_risk_level_per_country",
+                  "order": 100007,
+                  "preserveWhitespace": false,
+                  "title": "rationale_for_global_risk_level_per_country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "canada_risk_level_per_country",
+                  "order": 100008,
+                  "preserveWhitespace": false,
+                  "title": "canada_risk_level_per_country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "rationale_for_canada_risk_level_per_country",
+                  "order": 100009,
+                  "preserveWhitespace": false,
+                  "title": "rationale_for_canada_risk_level_per_country",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "json",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "list_of_summaries_per_region_day",
+                  "order": 100010,
+                  "preserveWhitespace": false,
+                  "title": "list_of_summaries_per_region_day",
+                  "type": "complex",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "json",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "list_indicators_per_region_day",
+                  "order": 100011,
+                  "preserveWhitespace": false,
+                  "title": "list_indicators_per_region_day",
+                  "type": "complex",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "summaries_aggregated_per_region_day",
+                  "order": 100012,
+                  "preserveWhitespace": false,
+                  "title": "summaries_aggregated_per_region_day",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "global_risk_level_per_region",
+                  "order": 100013,
+                  "preserveWhitespace": false,
+                  "title": "global_risk_level_per_region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "rationale_for_global_risk_level_per_region",
+                  "order": 100014,
+                  "preserveWhitespace": false,
+                  "title": "rationale_for_global_risk_level_per_region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                },
+                {
+                  "alignContent": "left",
+                  "allowHTML": false,
+                  "allowSearch": false,
+                  "booleanValues": [
+                    "false",
+                    "true"
+                  ],
+                  "displayAs": "string",
+                  "highlightLinks": false,
+                  "imageHeight": "",
+                  "imageTitleTemplate": "{{ @ }}",
+                  "imageUrlTemplate": "{{ @ }}",
+                  "imageWidth": "",
+                  "linkOpenInNewTab": true,
+                  "linkTextTemplate": "{{ @ }}",
+                  "linkTitleTemplate": "{{ @ }}",
+                  "linkUrlTemplate": "{{ @ }}",
+                  "name": "canada_risk_level_per_region",
+                  "order": 100015,
+                  "preserveWhitespace": false,
+                  "title": "canada_risk_level_per_region",
+                  "type": "string",
+                  "useMonospaceFont": false
+                }
+              ],
+              "itemsPerPage": 25,
+              "paginationSize": "default",
+              "version": 1,
+              "widgetType": "table",
+              "withRowNumber": false
+            }
+          }
+        },
+        {
+          "position": {
+            "height": 3,
+            "width": 1,
+            "x": 0,
+            "y": 9
+          },
+          "widget": {
+            "name": "54733c85",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "c5b1c54f",
+                  "disaggregated": true,
+                  "fields": [
+                    {
+                      "expression": "`canada_risk_level_per_region`",
+                      "name": "canada_risk_level_per_region"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "encodings": {
+                "value": {
+                  "fieldName": "canada_risk_level_per_region",
+                  "style": {
+                    "fontSize": 36
+                  }
+                }
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Canada Risk Level Per Region"
+              },
+              "version": 2,
+              "widgetType": "counter"
+            }
+          }
+        },
+        {
+          "position": {
+            "height": 3,
+            "width": 1,
+            "x": 0,
+            "y": 6
+          },
+          "widget": {
+            "name": "9b805163",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "c5b1c54f",
+                  "disaggregated": true,
+                  "fields": [
+                    {
+                      "expression": "`canada_risk_level_per_country`",
+                      "name": "canada_risk_level_per_country"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "encodings": {
+                "value": {
+                  "fieldName": "canada_risk_level_per_country",
+                  "style": {
+                    "fontSize": 36
+                  }
+                }
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Canada Risk Level per Country "
+              },
+              "version": 2,
+              "widgetType": "counter"
+            }
+          }
+        },
+        {
+          "position": {
+            "height": 3,
+            "width": 1,
+            "x": 0,
+            "y": 0
+          },
+          "widget": {
+            "name": "d844e98c",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "c5b1c54f",
+                  "disaggregated": true,
+                  "fields": [
+                    {
+                      "expression": "`global_risk_level_per_region`",
+                      "name": "global_risk_level_per_region"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "encodings": {
+                "value": {
+                  "fieldName": "global_risk_level_per_region",
+                  "style": {
+                    "fontSize": 36
+                  }
+                }
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Global risk Level Per Region "
+              },
+              "version": 2,
+              "widgetType": "counter"
+            }
+          }
+        },
+        {
+          "position": {
+            "height": 3,
+            "width": 1,
+            "x": 0,
+            "y": 3
+          },
+          "widget": {
+            "name": "c2cc4c6b",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "c5b1c54f",
+                  "disaggregated": true,
+                  "fields": [
+                    {
+                      "expression": "`global_risk_level_per_country`",
+                      "name": "global_risk_level_per_country"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "encodings": {
+                "value": {
+                  "fieldName": "global_risk_level_per_country",
+                  "style": {
+                    "fontSize": 36
+                  }
+                }
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Global Risk Level Per country\n"
+              },
+              "version": 2,
+              "widgetType": "counter"
+            }
+          }
+        }
+      ],
+      "name": "1302ce80",
+      "pageType": "PAGE_TYPE_CANVAS"
+    }
+  ],
+  "uiSettings": {
+    "genieSpace": {
+      "enablementMode": "ENABLEMENT_MODE_UNSPECIFIED",
+      "isEnabled": false
+    },
+    "theme": {
+      "canvasBackgroundColor": {
+        "dark": "#1F1E1D",
+        "light": "#F4F2ED"
+      },
+      "fontColor": {
+        "dark": "#FAFBF9",
+        "light": "#3D3C39"
+      },
+      "selectionColor": {
+        "dark": "#7A8F3E",
+        "light": "#5F7E52"
+      },
+      "visualizationColors": [
+        "#1A4F27",
+        "#B35900",
+        "#3A9BDC",
+        "#7A8F3E",
+        "#E8B200",
+        "#767676",
+        "#C23B22"
+      ],
+      "widgetBackgroundColor": {
+        "dark": "#1B1817",
+        "light": "#EBE9E2"
+      },
+      "widgetBorderColor": {
+        "dark": "#2F2E2B",
+        "light": "#D5CEC3"
+      },
+      "widgetHeaderAlignment": "LEFT"
+    }
+  }
+}
